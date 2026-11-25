@@ -24,3 +24,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "NOCTIS"
 include(":app")
+<<<<<<< HEAD
+=======
+ 
+>>>>>>> origin/main
