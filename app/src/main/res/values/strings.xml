@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NOCTIS</string>
+    <string name="noctis">NOCTIS</string>
+    <string name="el_observatorio_de_bolsillo">El observatorio de bolsillo</string>
+    <string name="mi_noche">Mi noche</string>
+    <string name="adaptacion_ocular">Adaptacion ocular</string>
+    <string name="acerca_de">Acerca de</string>
+</resources>
