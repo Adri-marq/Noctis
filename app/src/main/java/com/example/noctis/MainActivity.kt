@@ -7,6 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.net.toUri
 
 class MainActivity : AppCompatActivity() {
 
@@ -29,8 +30,8 @@ class MainActivity : AppCompatActivity() {
         }
 
         btnAcercaDe.setOnClickListener {
-            val url = "https://g"
-            val intent = Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url))
+            val url = "https://github.com/Adri-marq/Noctis"
+            val intent = Intent(Intent.ACTION_VIEW, url.toUri())
             startActivity(intent)
         }
 
