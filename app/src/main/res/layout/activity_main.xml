@@ -1,73 +1,77 @@
 <?xml version="1.0" encoding="utf-8"?>
-
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#101827"
-    android:padding="24dp">
+    android:fillViewport="true">
 
-    <TextView
-        android:id="@+id/titulo"
-        android:layout_width="wrap_content"
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="NOCTIS"
-        android:textColor="#FFFFFF"
-        android:textSize="38sp"
-        android:textStyle="bold"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toTopOf="@id/lema"
-        app:layout_constraintVertical_chainStyle="packed"/>
+        android:minHeight="400dp"
+        android:padding="24dp">
 
-    <TextView
-        android:id="@+id/lema"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="El observatorio de bolsillo"
-        android:textColor="#AAB9CE"
-        android:textSize="16sp"
-        android:layout_marginTop="10dp"
-        app:layout_constraintTop_toBottomOf="@id/titulo"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toTopOf="@id/btnMiNoche"/>
+        <TextView
+            android:id="@+id/titulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NOCTIS"
+            android:textColor="#FFFFFF"
+            android:textSize="38sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/lema"
+            app:layout_constraintVertical_chainStyle="packed" />
 
-    <Button
-        android:id="@+id/btnMiNoche"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="Mi noche"
-        android:layout_marginTop="70dp"
-        app:layout_constraintTop_toBottomOf="@id/lema"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toTopOf="@id/btnAdaptacion"/>
+        <TextView
+            android:id="@+id/lema"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="El observatorio de bolsillo"
+            android:textColor="#AAB9CE"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/titulo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/btnMiNoche" />
 
-    <Button
-        android:id="@+id/btnAdaptacion"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="Adaptación ocular"
-        android:layout_marginTop="15dp"
-        app:layout_constraintTop_toBottomOf="@id/btnMiNoche"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toTopOf="@id/btnAcercaDe"/>
+        <Button
+            android:id="@+id/btnMiNoche"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text="Mi noche"
+            app:layout_constraintTop_toBottomOf="@id/lema"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/btnAdaptacion" />
 
-    <Button
-        android:id="@+id/btnAcercaDe"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="Acerca de"
-        android:layout_marginTop="15dp"
-        app:layout_constraintTop_toBottomOf="@id/btnAdaptacion"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"/>
+        <Button
+            android:id="@+id/btnAdaptacion"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Adaptación ocular"
+            app:layout_constraintTop_toBottomOf="@id/btnMiNoche"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/btnAcercaDe" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <Button
+            android:id="@+id/btnAcercaDe"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Acerca de"
+            app:layout_constraintTop_toBottomOf="@id/btnAdaptacion"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

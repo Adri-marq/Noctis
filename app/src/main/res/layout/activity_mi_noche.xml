@@ -1,99 +1,120 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#101827"
-    android:padding="24dp">
+    android:fillViewport="true">
 
-    <TextViewS
-        android:id="@+id/titulo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Mi noche"
-        android:textColor="#FFFFFF"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        android:layout_marginTop="40dp"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
-
-    <TextView
-        android:id="@+id/descripcion"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Consulta las condiciones para observar el cielo"
-        android:textColor="#AAB9CE"
-        android:textSize="14sp"
-        android:gravity="center"
-        android:layout_marginTop="10dp"
-        app:layout_constraintTop_toBottomOf="@id/titulo"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
-
-    <TextView
-        android:id="@+id/condicionesTitulo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Condiciones de observación"
-        android:textColor="#C4B5FD"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:layout_marginTop="60dp"
-        app:layout_constraintTop_toBottomOf="@id/descripcion"
-        app:layout_constraintStart_toStartOf="parent"/>
-
-    <TextView
-        android:id="@+id/temperatura"
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Temperatura: -- °C"
-        android:textColor="#FFFFFF"
-        android:textSize="16sp"
-        android:padding="12dp"
-        android:background="#1D2A40"
-        android:layout_marginTop="15dp"
-        app:layout_constraintTop_toBottomOf="@id/condicionesTitulo"
-        app:layout_constraintStart_toStartOf="parent"/>
+        android:padding="24dp">
 
-    <TextView
-        android:id="@+id/nubosidad"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Nubosidad: -- %"
-        android:textColor="#FFFFFF"
-        android:textSize="16sp"
-        android:padding="12dp"
-        android:background="#1D2A40"
-        android:layout_marginTop="10dp"
-        app:layout_constraintTop_toBottomOf="@id/temperatura"
-        app:layout_constraintStart_toStartOf="parent"/>
+        <TextView
+            android:id="@+id/titulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mi noche"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
 
-    <TextView
-        android:id="@+id/visibilidad"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Visibilidad: --"
-        android:textColor="#FFFFFF"
-        android:textSize="16sp"
-        android:padding="12dp"
-        android:background="#1D2A40"
-        android:layout_marginTop="10dp"
-        app:layout_constraintTop_toBottomOf="@id/nubosidad"
-        app:layout_constraintStart_toStartOf="parent"/>
+        <TextView
+            android:id="@+id/descripcion"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Consulta las condiciones para observar el cielo"
+            android:textColor="#AAB9CE"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/titulo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
 
-    <TextView
-        android:id="@+id/consejo"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Consejo: busca un lugar oscuro y alejado de las luces de la ciudad."
-        android:textColor="#AAB9CE"
-        android:textSize="14sp"
-        android:gravity="center"
-        android:layout_marginTop="40dp"
-        app:layout_constraintTop_toBottomOf="@id/visibilidad"
-        app:layout_constraintStart_toStartOf="parent"/>
+        <TextView
+            android:id="@+id/condicionesTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Condiciones de observación"
+            android:textColor="#C4B5FD"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="35dp"
+            app:layout_constraintTop_toBottomOf="@id/descripcion"
+            app:layout_constraintStart_toStartOf="parent"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView
+            android:id="@+id/temperatura"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Temperatura: -- °C"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#1D2A40"
+            android:layout_marginTop="15dp"
+            app:layout_constraintTop_toBottomOf="@id/condicionesTitulo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/nubosidad"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Nubosidad: -- %"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#1D2A40"
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/temperatura"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/visibilidad"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Visibilidad: --"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="#1D2A40"
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/nubosidad"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/consejo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Consejo: busca un lugar oscuro y alejado de las luces de la ciudad."
+            android:textColor="#AAB9CE"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="25dp"
+            app:layout_constraintTop_toBottomOf="@id/visibilidad"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <Button
+            android:id="@+id/btnVolver"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Volver"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="16dp"
+            app:layout_constraintTop_toBottomOf="@id/consejo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
